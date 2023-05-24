@@ -11,5 +11,5 @@ This document outlines our use of Amazon RDS with Postgres for our database host
 
 # Resources Used
 
-- [How to use Amazon RDS (YouTube)](https://www.youtube.com/watch?v=I_fTQTsz2nQ): A video tutorial on using Amazon RDS.
+- [Set up RDS instance with Postgres](https://www.youtube.com/watch?v=I_fTQTsz2nQ): A video tutorial on using Amazon RDS.
 - [Amazon RDS User Guide](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html): The official user guide from AWS, providing comprehensive information on RDS setup and management.
